@@ -1,0 +1,6 @@
+#FileLock
+#Tue May 05 10:44:08 ICT 2026
+hostName=host.docker.internal
+id=19df63c6bd3626b3b13cd0fa1edb6e42fa19d3c5cd9
+method=file
+server=172.17.48.110\:56104

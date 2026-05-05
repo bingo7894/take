@@ -1,0 +1,22 @@
+Angular Meterial
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+
+การสร้างโปรเจค Angular เชื่อม Boostap
+ng new my-angular-app
+cd my-angular-app
+
+npm install bootstrap @popperjs/core
+
+angular.json
+"styles": [
+  "node_modules/bootstrap/dist/css/bootstrap.min.css",
+  "src/styles.css"
+],
+"scripts": [
+  "node_modules/@popperjs/core/dist/umd/popper.min.js",
+  "node_modules/bootstrap/dist/js/bootstrap.min.js"
+]
+
+style.css
+@import "bootstrap/scss/bootstrap";
